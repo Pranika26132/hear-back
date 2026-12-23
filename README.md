@@ -2,13 +2,15 @@
 
 A concept for Handshake's job search: sort jobs by how likely the employer is to answer you, not only by how likely you are to click.
 
-**Live demo:** ADD YOUR LINK
+**Live demo:** https://pranika26132.github.io/hear-back/
 
 ![The job list sorted by "Likely to hear back"](cover.png)
 
 ## Why I picked this
 
-TODO: two or three sentences in your own words. What happened when you applied and heard nothing? What did you do about it?
+I applied to several internships on Handshake, never heard back, and got discouraged enough to stop using it. Everyone says to apply to everything, but that doesn't feel realistic, and I couldn't tell if I was applying to the right things.
+
+So I built a "Likely to hear back" sort for job search. It ranks jobs by how well they fit you, how often the employer replies and how recently they were active, and shows the reasons on every job. A "no" counts as an answer, because the problem is silence, not rejection. All data is made up. I used Claude to help brainstorm and write the code.
 
 ## The problem
 
@@ -47,7 +49,7 @@ The student, the employers and every number are invented, in [`src/data.ts`](src
 
 ## How I used AI
 
-I used Claude to brainstorm ideas, write the code and draft this README. I chose the problem and this direction from the options we discussed. TODO: add what you changed yourself.
+I came up with the idea and identified the problem myself, then used Claude to help write the code. I guided the development, made decisions about features and functionality, and worked through debugging and refining the app.
 
 ## Run it
 
